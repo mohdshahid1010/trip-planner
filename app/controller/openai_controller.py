@@ -12,5 +12,5 @@ def get_recommendations(user_message: PromptRequest):
 
 
 @router.post("/getCompatibilityScore")
-def get_compatibility_score(user_message: PromptRequest):
-    return service.call_openai_api(user_message.user_message)
+def get_compatibility_score(itinerary_request: dict):
+    return service.get_score(itinerary_request)

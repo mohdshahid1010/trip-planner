@@ -2,8 +2,10 @@ from pydantic import BaseModel
 
 
 class SearchCriteria:
-    pass
+    startDate: str
+    endDate: str
+    destination: str
 
 
 class ItineraryRequest(BaseModel):
-    searchCriteria: SearchCriteria 
+    searchCriteria: SearchCriteria
